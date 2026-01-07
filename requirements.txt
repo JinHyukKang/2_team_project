@@ -7,4 +7,3 @@ plotly
 seaborn
 statsmodels
 matplotlib
-re
